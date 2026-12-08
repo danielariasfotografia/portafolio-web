@@ -122,7 +122,7 @@ content:
           - name: galerias
             label: Mis galerías
             type: object
-            description: "Ábrelas para editarlas. **Arrastra** una galería para cambiar su orden en la web. Usa **Add** al final para crear una galería nueva."
+            description: "Ábrelas para editarlas. **Arrastra** una galería para cambiar su orden en la web. Usa **Agregar elemento** al final para crear una galería nueva. Para borrar una galería usa la papelera (o mejor, márcala como oculta)."
             list:
               collapsible:
                 collapsed: true
