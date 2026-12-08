@@ -1,0 +1,515 @@
+{
+  "textos": {
+    "logo": "Daniel Arias",
+    "subtitulo": "Portafolio fotográfico",
+    "nombre": "Daniel",
+    "apellido": "Arias",
+    "frase_inicio": "Retratos, eventos y estudio con una mirada cuidada: luz que acompaña, momentos que se quedan.",
+    "titulo_galerias": "Galerías",
+    "intro_galerias": "Cada colección abre su propio espacio. Elige una portada y recorre la serie completa en pantalla grande.",
+    "titulo_quien_soy": "Quién soy",
+    "bio_1": "Soy Daniel Arias, fotógrafo. Me interesa la gente: sus gestos, su manera de mirar y esa fracción de segundo en la que dejan de posar y aparecen tal como son.",
+    "bio_2": "Trabajo con luz natural y de estudio, en exteriores, en eventos y en sesiones de producto. Cada encuentro empieza con una conversación para entender qué quieres contar y termina con imágenes que puedas guardar por mucho tiempo.",
+    "cita": "“La mejor foto es la que te hace volver a ese momento.”",
+    "titulo_agenda": "Escríbeme y agenda tu sesión",
+    "intro_agenda": "Cuéntame qué tienes en mente: un retrato, un evento, una sesión familiar o fotos para tu marca. Te respondo para acordar fecha, lugar y detalles.",
+    "pie": "Daniel Arias · Fotografía"
+  },
+  "perfil": {
+    "foto": "",
+    "forma_marco": "arco"
+  },
+  "contacto": {
+    "whatsapp": "",
+    "correo": "danielariasfotografia@gmail.com",
+    "instagram": ""
+  },
+  "collage_inicio": [
+    "/img/fotos/31.jpg",
+    "/img/fotos/10.jpg",
+    "/img/fotos/47.jpg",
+    "/img/fotos/21.jpg",
+    "/img/fotos/68.jpg",
+    "/img/fotos/07.jpg",
+    "/img/fotos/03.jpg",
+    "/img/fotos/16.jpg",
+    "/img/fotos/40.jpg",
+    "/img/fotos/77.jpg",
+    "/img/fotos/27.jpg",
+    "/img/fotos/61.jpg",
+    "/img/fotos/25.jpg",
+    "/img/fotos/69.jpg",
+    "/img/fotos/33.jpg",
+    "/img/fotos/30.jpg",
+    "/img/fotos/08.jpg",
+    "/img/fotos/52.jpg",
+    "/img/fotos/24.jpg",
+    "/img/fotos/72.jpg",
+    "/img/fotos/37.jpg",
+    "/img/fotos/04.jpg",
+    "/img/fotos/19.jpg",
+    "/img/fotos/57.jpg",
+    "/img/fotos/13.jpg"
+  ],
+  "galerias": [
+    {
+      "nombre": "Retratos",
+      "descripcion": "Miradas, gestos y luz natural.",
+      "oculta": false,
+      "portada": "/img/fotos/17.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/17.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/27.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/18.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/14.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/22.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/23.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/24.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/25.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/26.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/28.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/29.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Estudio & Moda",
+      "descripcion": "Color, actitud y luz controlada.",
+      "oculta": false,
+      "portada": "/img/fotos/31.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/31.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/30.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/32.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/33.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/20.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/21.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/15.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/16.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/19.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Calle & Documental",
+      "descripcion": "Historias reales en la ciudad.",
+      "oculta": false,
+      "portada": "/img/fotos/07.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/07.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/05.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/06.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/08.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/09.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/10.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/11.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/12.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/13.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Familia & Niños",
+      "descripcion": "Juego, ternura y primeras veces.",
+      "oculta": false,
+      "portada": "/img/fotos/37.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/37.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/34.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/35.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/36.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/38.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/39.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/40.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/41.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/42.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/43.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/44.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Deportes",
+      "descripcion": "Movimiento congelado en el momento justo.",
+      "oculta": false,
+      "portada": "/img/fotos/61.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/61.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/63.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/64.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/65.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/51.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/52.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/58.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/53.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/54.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/59.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/62.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/66.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/67.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/55.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/56.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/57.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/60.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Eventos",
+      "descripcion": "Celebraciones contadas desde adentro.",
+      "oculta": false,
+      "portada": "/img/fotos/77.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/77.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/69.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/68.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/76.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/75.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/74.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/73.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/70.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/71.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/72.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/78.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/79.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/80.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Producto",
+      "descripcion": "Objetos con carácter para tu marca.",
+      "oculta": false,
+      "portada": "/img/fotos/03.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/03.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/04.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/02.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    },
+    {
+      "nombre": "Naturaleza",
+      "descripcion": "Detalles pequeños, color y textura.",
+      "oculta": false,
+      "portada": "/img/fotos/49.jpg",
+      "fotos": [
+        {
+          "imagen": "/img/fotos/49.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/50.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/47.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/48.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/46.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        },
+        {
+          "imagen": "/img/fotos/45.jpg",
+          "tamano": "mediana",
+          "oculta": false
+        }
+      ]
+    }
+  ]
+}
