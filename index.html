@@ -266,7 +266,7 @@ function render(){
  const P=S.perfil||{},forms=['arco','circulo','cuadrada','redondeada'];
  $('#portrait').className='portrait f-'+(forms.includes(P.forma_marco)?P.forma_marco:'arco');
  $('#portrait').querySelector('img')?.remove();
- if(P.foto){const i=new Image();i.alt='Foto de '+(T.logo||'');i.src=src(P.foto);$('#portrait').prepend(i);$('#pph').style.display='none'}
+ if(P.foto){const i=new Image();i.alt='Foto de '+(T.logo||'');i.src=src(P.foto);i.style.objectPosition='center '+({arriba:'top',abajo:'bottom'}[P.encuadre]||'center');$('#portrait').prepend(i);$('#pph').style.display='none'}
  /* contact */
  const C=S.contacto||{},wa=String(C.whatsapp||'').replace(/\D/g,''),ig=String(C.instagram||'').replace(/^@/,'').trim(),p=[];
  if(wa)p.push(`<span>WhatsApp <a href="https://wa.me/${esc(wa)}" target="_blank" rel="noopener">+${esc(wa)}</a></span>`);
@@ -331,7 +331,24 @@ $('#form').onsubmit=async e=>{
 };
 
 /* boot */
-fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{S=j;render()}).catch(()=>{$('#cards').innerHTML='<p class="note">No se pudo cargar el contenido. Recarga la página.</p>'});
+const getJ=n=>fetch('content/'+n+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+const fail=()=>{$('#cards').innerHTML='<p class="note">No se pudo cargar el contenido. Recarga la página.</p>'};
+const arr=v=>Array.isArray(v)?v:(v?[v]:[]);
+Promise.all(['inicio','quien-soy','galerias','contacto'].map(getJ)).then(([I,Q,GA,CO])=>{
+ const sizes=['pequena','mediana','grande','completa'],def=sizes.includes(GA.tamano_normal)?GA.tamano_normal:'mediana';
+ S={
+  textos:{logo:I.nombre_menu,subtitulo:I.texto_sobre_nombre,nombre:I.nombre,apellido:I.apellido,frase_inicio:I.frase,pie:I.pie,
+   titulo_galerias:GA.titulo,intro_galerias:GA.introduccion,
+   titulo_quien_soy:Q.titulo,bio_1:Q.parrafo_1,bio_2:Q.parrafo_2,cita:Q.cita,
+   titulo_agenda:CO.titulo,intro_agenda:CO.introduccion},
+  perfil:{foto:Q.foto,forma_marco:Q.forma_marco,encuadre:Q.encuadre},
+  contacto:{whatsapp:CO.whatsapp,correo:CO.correo,instagram:CO.instagram},
+  collage_inicio:arr(I.collage),
+  galerias:arr(GA.galerias).map(g=>{const t={};arr(g&&g.tamanos).forEach(x=>{if(x&&x.foto&&sizes.includes(x.tamano))t[src(x.foto)]=x.tamano});
+   return {...g,fotos:arr(g&&g.fotos).filter(Boolean).map(p=>({imagen:p,tamano:t[src(p)]||def}))}})
+ };
+ render();
+}).catch(()=>getJ('site').then(j=>{S=j;render()}).catch(fail));
 }
 </script>
 </body>

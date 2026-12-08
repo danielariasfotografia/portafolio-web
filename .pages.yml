@@ -2,71 +2,199 @@ media:
   input: img/fotos
   output: /img/fotos
   extensions: [jpg, jpeg, png, webp]
+  rename: safe
+
+settings:
+  content:
+    merge: true
 
 content:
-  - name: sitio
-    label: Mi página
-    type: file
-    path: content/site.json
-    format: json
-    fields:
-      - name: textos
-        label: Textos de la página
-        type: object
+  - name: mi_web
+    label: Mi web
+    type: group
+    items:
+
+      # ───────────── 1. INICIO ─────────────
+      - name: inicio
+        label: "1 · Inicio y collage"
+        type: file
+        path: content/inicio.json
+        format: json
         fields:
-          - { name: logo, label: Nombre en el menú, type: string }
-          - { name: subtitulo, label: Texto sobre tu nombre, type: string }
-          - { name: nombre, label: Nombre, type: string }
-          - { name: apellido, label: Apellido (va en cursiva), type: string }
-          - { name: frase_inicio, label: Frase del inicio, type: text }
-          - { name: titulo_galerias, label: Título de galerías, type: string }
-          - { name: intro_galerias, label: Introducción de galerías, type: text }
-          - { name: titulo_quien_soy, label: Título de Quién soy, type: string }
-          - { name: bio_1, label: Presentación (párrafo 1), type: text }
-          - { name: bio_2, label: Presentación (párrafo 2), type: text }
-          - { name: cita, label: Frase destacada, type: string }
-          - { name: titulo_agenda, label: Título de agenda, type: string }
-          - { name: intro_agenda, label: Introducción de agenda, type: text }
-          - { name: pie, label: Texto del pie de página, type: string }
-      - name: perfil
-        label: Mi foto de perfil
-        type: object
-        fields:
-          - { name: foto, label: Foto de perfil, type: image }
-          - name: forma_marco
-            label: Forma del marco
-            type: select
+          - name: nombre
+            label: Tu nombre
+            type: string
+            description: "Aparece grande en la portada."
+          - name: apellido
+            label: Tu apellido
+            type: string
+            description: "Aparece al lado del nombre, en *cursiva morada*."
+          - name: texto_sobre_nombre
+            label: Texto pequeño encima del nombre
+            type: string
+          - name: frase
+            label: Frase de presentación
+            type: text
+            description: "Una o dos líneas bajo tu nombre."
+          - name: collage
+            label: Fotos del collage de fondo
+            type: image
+            description: "**Elige varias a la vez.** Se mueven detrás de tu nombre. Lo ideal: entre 15 y 25 fotos."
             options:
-              values: [arco, circulo, cuadrada, redondeada]
-      - name: contacto
-        label: Contacto
-        type: object
+              multiple: true
+              unique: true
+          - name: nombre_menu
+            label: Nombre en el menú superior
+            type: string
+          - name: pie
+            label: Texto del pie de página
+            type: string
+
+      # ───────────── 2. QUIÉN SOY ─────────────
+      - name: quien_soy
+        label: "2 · Quién soy"
+        type: file
+        path: content/quien-soy.json
+        format: json
         fields:
-          - { name: whatsapp, label: "WhatsApp con indicativo (ej. 573001234567)", type: string }
-          - { name: correo, label: Correo (aquí llegan las solicitudes), type: string }
-          - { name: instagram, label: Usuario de Instagram (sin @), type: string }
-      - name: collage_inicio
-        label: Fotos del collage del inicio
-        type: image
-        list: true
+          - name: titulo
+            label: Título de la sección
+            type: string
+          - name: foto
+            label: Tu foto de presentación
+            type: image
+            description: "Va a la **izquierda**, al lado de tu descripción. Mejor una foto vertical."
+          - name: forma_marco
+            label: Forma del marco de tu foto
+            type: select
+            default: arco
+            options:
+              values:
+                - { value: arco, label: "Arco (arriba redondeado)" }
+                - { value: circulo, label: "Círculo" }
+                - { value: cuadrada, label: "Cuadrada" }
+                - { value: redondeada, label: "Rectángulo con bordes suaves" }
+          - name: encuadre
+            label: ¿Qué parte de la foto se ve?
+            type: select
+            default: centro
+            description: "Si tu cara queda cortada, prueba *Arriba*."
+            options:
+              values:
+                - { value: arriba, label: "Arriba" }
+                - { value: centro, label: "Centro" }
+                - { value: abajo, label: "Abajo" }
+          - name: parrafo_1
+            label: Descripción · párrafo 1
+            type: text
+          - name: parrafo_2
+            label: Descripción · párrafo 2
+            type: text
+          - name: cita
+            label: Frase destacada
+            type: string
+            description: "Sale en letra grande bajo tu descripción. Déjala vacía si no quieres frase."
+
+      # ───────────── 3. GALERÍAS ─────────────
       - name: galerias
-        label: Galerías (arrastra para cambiar el orden)
-        type: object
-        list: true
+        label: "3 · Galerías"
+        type: file
+        path: content/galerias.json
+        format: json
         fields:
-          - { name: nombre, label: Nombre de la galería, type: string }
-          - { name: descripcion, label: Descripción corta, type: string }
-          - { name: oculta, label: Ocultar esta galería, type: boolean }
-          - { name: portada, label: Portada, type: image }
-          - name: fotos
-            label: Fotos (arrastra para cambiar la posición)
+          - name: titulo
+            label: Título de la sección
+            type: string
+          - name: introduccion
+            label: Texto de introducción
+            type: text
+          - name: tamano_normal
+            label: Tamaño normal de las fotos
+            type: select
+            default: mediana
+            description: "Tamaño que tendrán todas las fotos de las galerías, salvo las que cambies abajo en cada galería."
+            options:
+              values:
+                - { value: pequena, label: "Pequeña (4 por fila)" }
+                - { value: mediana, label: "Mediana (3 por fila)" }
+                - { value: grande, label: "Grande (media pantalla)" }
+                - { value: completa, label: "Completa (todo el ancho)" }
+          - name: galerias
+            label: Mis galerías
             type: object
-            list: true
+            description: "Ábrelas para editarlas. **Arrastra** una galería para cambiar su orden en la web. Usa **Add** al final para crear una galería nueva."
+            list:
+              collapsible:
+                collapsed: true
+                summary: "Galería {index} · {nombre}"
             fields:
-              - { name: imagen, label: Foto, type: image }
-              - name: tamano
-                label: Tamaño
-                type: select
+              - name: nombre
+                label: Nombre de la galería
+                type: string
+                required: true
+              - name: descripcion
+                label: Descripción corta
+                type: string
+              - name: portada
+                label: Portada
+                type: image
+                description: "La foto que se ve en la tarjeta de la galería. Si la dejas vacía se usa la primera foto."
+              - name: fotos
+                label: Fotos de la galería
+                type: image
+                description: "**Puedes elegir o subir varias a la vez.** El orden aquí es el orden en la web. Para quitar una foto, bórrala de esta lista (no se borra de tu biblioteca)."
                 options:
-                  values: [pequena, mediana, grande, completa]
-              - { name: oculta, label: Ocultar esta foto, type: boolean }
+                  multiple: true
+                  unique: true
+              - name: tamanos
+                label: Fotos con otro tamaño (opcional)
+                type: object
+                description: "Si quieres que alguna foto se vea más grande o más pequeña que las demás, añádela aquí."
+                list:
+                  collapsible:
+                    collapsed: false
+                    summary: "Foto con tamaño {tamano}"
+                fields:
+                  - name: foto
+                    label: Foto
+                    type: image
+                  - name: tamano
+                    label: Tamaño
+                    type: select
+                    default: grande
+                    options:
+                      values:
+                        - { value: pequena, label: "Pequeña (4 por fila)" }
+                        - { value: mediana, label: "Mediana (3 por fila)" }
+                        - { value: grande, label: "Grande (media pantalla)" }
+                        - { value: completa, label: "Completa (todo el ancho)" }
+              - name: oculta
+                label: Ocultar esta galería de la web
+                type: boolean
+                description: "Actívalo para esconderla sin borrarla."
+
+      # ───────────── 4. CONTACTO ─────────────
+      - name: contacto
+        label: "4 · Contacto y agenda"
+        type: file
+        path: content/contacto.json
+        format: json
+        fields:
+          - name: titulo
+            label: Título de la sección
+            type: string
+          - name: introduccion
+            label: Texto de introducción
+            type: text
+          - name: whatsapp
+            label: Tu WhatsApp
+            type: string
+            description: "Con indicativo del país y sin espacios. Ejemplo: `573001234567`"
+          - name: correo
+            label: Tu correo
+            type: string
+            description: "Aquí te llegan las solicitudes de sesión."
+          - name: instagram
+            label: Tu usuario de Instagram
+            type: string
+            description: "Sin la @. Ejemplo: `danielariasfoto`"
