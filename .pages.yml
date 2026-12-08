@@ -1,0 +1,72 @@
+media:
+  input: img/fotos
+  output: /img/fotos
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: sitio
+    label: Mi página
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: textos
+        label: Textos de la página
+        type: object
+        fields:
+          - { name: logo, label: Nombre en el menú, type: string }
+          - { name: subtitulo, label: Texto sobre tu nombre, type: string }
+          - { name: nombre, label: Nombre, type: string }
+          - { name: apellido, label: Apellido (va en cursiva), type: string }
+          - { name: frase_inicio, label: Frase del inicio, type: text }
+          - { name: titulo_galerias, label: Título de galerías, type: string }
+          - { name: intro_galerias, label: Introducción de galerías, type: text }
+          - { name: titulo_quien_soy, label: Título de Quién soy, type: string }
+          - { name: bio_1, label: Presentación (párrafo 1), type: text }
+          - { name: bio_2, label: Presentación (párrafo 2), type: text }
+          - { name: cita, label: Frase destacada, type: string }
+          - { name: titulo_agenda, label: Título de agenda, type: string }
+          - { name: intro_agenda, label: Introducción de agenda, type: text }
+          - { name: pie, label: Texto del pie de página, type: string }
+      - name: perfil
+        label: Mi foto de perfil
+        type: object
+        fields:
+          - { name: foto, label: Foto de perfil, type: image }
+          - name: forma_marco
+            label: Forma del marco
+            type: select
+            options:
+              values: [arco, circulo, cuadrada, redondeada]
+      - name: contacto
+        label: Contacto
+        type: object
+        fields:
+          - { name: whatsapp, label: "WhatsApp con indicativo (ej. 573001234567)", type: string }
+          - { name: correo, label: Correo (aquí llegan las solicitudes), type: string }
+          - { name: instagram, label: Usuario de Instagram (sin @), type: string }
+      - name: collage_inicio
+        label: Fotos del collage del inicio
+        type: image
+        list: true
+      - name: galerias
+        label: Galerías (arrastra para cambiar el orden)
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre de la galería, type: string }
+          - { name: descripcion, label: Descripción corta, type: string }
+          - { name: oculta, label: Ocultar esta galería, type: boolean }
+          - { name: portada, label: Portada, type: image }
+          - name: fotos
+            label: Fotos (arrastra para cambiar la posición)
+            type: object
+            list: true
+            fields:
+              - { name: imagen, label: Foto, type: image }
+              - name: tamano
+                label: Tamaño
+                type: select
+                options:
+                  values: [pequena, mediana, grande, completa]
+              - { name: oculta, label: Ocultar esta foto, type: boolean }

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Arias · Fotografía</title>
+<meta name="description" content="Portafolio fotográfico de Daniel Arias: retratos, estudio, eventos, familia y más. Agenda tu sesión.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daniel Arias · Fotografía">
+<meta property="og:description" content="Retratos, estudio, eventos y familia. Mira las galerías y agenda tu sesión.">
+<meta property="og:image" content="https://danielariasfotografia.pages.dev/thumb.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://danielariasfotografia.pages.dev/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07060b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307060b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23c9b8ff'%3EDA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, nocturnal, gallery-like — a photographer's studio after dark.
+   IDEA: a dark studio with soft lights out of focus; each category is a print hung on the wall.
+   PICTURE: moving collage of the best frames in the hero, bokeh orbs behind everything.
+   COLOUR and TYPE: near-black #07060b, violet #8b5cf6 + blue #4f7cff glow, warm white ink; Cormorant Garamond + Manrope.
+   LAYOUT: full-bleed hero, card wall of galleries, portrait + bio, one calm booking column. */
+:root{color-scheme:dark;--bg:#07060b;--bg2:#0e0c16;--ink:#f3f0f7;--mute:#a49fb4;--line:rgba(255,255,255,.1);--vio:#8b5cf6;--blue:#4f7cff;--glass:rgba(16,13,26,.62)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+#bokeh{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bokeh i{position:absolute;border-radius:50%;filter:blur(var(--b));opacity:var(--o);background:radial-gradient(circle at 40% 40%,var(--c),transparent 68%);animation:drift var(--d) ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(var(--x),var(--y)) scale(1.12)}}
+main,nav,footer{position:relative;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,16px);transition:background .3s}
+nav.solid{background:rgba(7,6,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font-family:"Cormorant Garamond",serif;font-size:24px;text-decoration:none;letter-spacing:.02em;white-space:nowrap}
+nav .links{display:flex;gap:clamp(12px,2.4vw,32px);align-items:center;font-size:14px}
+nav .links a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);text-decoration:none;cursor:pointer;font-size:14px;transition:.25s;white-space:nowrap}
+.btn:hover{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.08)}
+.btn.glow{border:0;background:linear-gradient(120deg,var(--vio),var(--blue));color:#fff;box-shadow:0 8px 30px -8px rgba(124,92,255,.7)}
+.btn.glow:hover{filter:brightness(1.12)}
+.btn:disabled{opacity:.6;cursor:wait}
+nav .links .btn{color:#fff;min-height:40px;padding:0 18px}
+:focus-visible{outline:2px solid #b9a4ff;outline-offset:3px}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);place-items:center}
+.cols{position:absolute;inset:-4vh -2vw;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;transform:rotate(-4deg) scale(1.08)}
+.col{display:flex;flex-direction:column;gap:12px;animation:up 70s linear infinite}
+.col:nth-child(even){animation-name:down;animation-duration:80s}
+.col img{width:100%;border-radius:6px;filter:saturate(.95) brightness(.8);background:var(--bg2)}
+@keyframes up{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@keyframes down{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(7,6,11,.88),rgba(7,6,11,.55) 60%,rgba(7,6,11,.25)),linear-gradient(to bottom,rgba(7,6,11,.6),transparent 22%,transparent 70%,var(--bg))}
+.hero-c{position:relative;z-index:2;text-align:center;padding:0 16px;width:100%;max-width:900px}
+.hero-c .kick{font-size:14px;color:#cfc6ef;margin:0 0 18px}
+.hero-c h1{font-size:clamp(52px,11vw,148px);font-weight:300;letter-spacing:-.01em}
+.hero-c h1 em{font-style:italic;background:linear-gradient(100deg,#c9b8ff,#8fb0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-c p.tag{font-size:clamp(16px,1.6vw,19px);color:var(--mute);max-width:560px;margin:20px auto 32px}
+.hero-c .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.scrollhint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;font-size:12px;color:var(--mute)}
+.band{padding:clamp(64px,9vw,128px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,52px)}
+.head h2{font-size:clamp(40px,5vw,64px);font-weight:300}
+.head p{max-width:440px;color:var(--mute);margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+.card{position:relative;display:block;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--bg2);isolation:isolate;text-decoration:none}
+.card:nth-child(4n+2),.card:nth-child(4n+4){transform:translateY(36px)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s;filter:brightness(.82)}
+.card .empty{position:absolute;inset:0;background:radial-gradient(circle at 30% 30%,rgba(139,92,246,.35),transparent 60%),radial-gradient(circle at 70% 70%,rgba(79,124,255,.3),transparent 60%),#0e0c16}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,4,10,.92),rgba(5,4,10,.1) 55%,transparent);z-index:1}
+.card::before{content:"";position:absolute;inset:0;border-radius:14px;padding:1px;background:transparent;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;z-index:3;transition:background .5s;pointer-events:none}
+.card:hover img{transform:scale(1.06);filter:brightness(1)}
+.card:hover::before{background:linear-gradient(140deg,rgba(167,139,250,.9),rgba(96,140,255,.6))}
+.card .meta{position:absolute;left:20px;right:20px;bottom:18px;z-index:2}
+.card h3{font-size:clamp(24px,2.4vw,34px)}
+.card .n{font-size:13px;color:#c8c0dc;display:flex;justify-content:space-between;margin-top:6px}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.portrait{position:relative;width:100%;overflow:hidden;background:linear-gradient(160deg,#1a1430,#0c0b18);box-shadow:0 40px 90px -30px rgba(110,80,255,.45)}
+.portrait.f-arco{aspect-ratio:4/5;border-radius:999px 999px 16px 16px}
+.portrait.f-circulo{aspect-ratio:1;border-radius:50%}
+.portrait.f-cuadrada{aspect-ratio:1;border-radius:4px}
+.portrait.f-redondeada{aspect-ratio:4/5;border-radius:28px}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--mute)}
+.portrait .ph b{display:block;font:300 96px/1 "Cormorant Garamond",serif;color:#cbbcff}
+.about h2{font-size:clamp(40px,5vw,64px);font-weight:300;margin-bottom:24px}
+.about p{color:#d6d1e2;max-width:60ch}
+.quote{font:italic 300 clamp(24px,2.4vw,30px)/1.3 "Cormorant Garamond",serif;color:#cbbcff!important;border-left:1px solid rgba(167,139,250,.5);padding-left:20px;margin:30px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips a{font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:#d6d1e2}
+.chips a:hover{border-color:rgba(167,139,250,.6)}
+.contactline{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:28px;font-size:14px;color:var(--mute)}
+.contactline a{text-decoration:none;color:var(--ink)}
+.book{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.book h2{font-size:clamp(40px,5vw,64px);font-weight:300;margin-bottom:20px}
+.book .lead{color:var(--mute);max-width:44ch}
+form.f{background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:grid;gap:6px;font-size:13px;color:var(--mute)}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;font-size:16px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.04)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:#a78bfa;box-shadow:0 0 0 3px rgba(139,92,246,.22)}
+select option{background:#14111f}
+.note{font-size:13px;color:var(--mute);margin:0}
+.ok{padding:28px;text-align:center}
+.ok h3{font-size:36px;margin-bottom:8px}
+.ok .btn{margin-top:16px}
+footer{padding:40px max(5vw,16px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:13px}
+#gv{position:fixed;inset:0;z-index:30;background:rgba(7,6,11,.97);overflow-y:auto;display:none}
+#gv.on{display:block}
+.gv-top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(4vw,16px);background:rgba(7,6,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.gv-head{padding:clamp(36px,6vw,72px) max(5vw,16px) 28px;max-width:1340px;margin:0 auto}
+.gv-head h2{font-size:clamp(44px,7vw,96px);font-weight:300}
+.gv-head p{color:var(--mute);margin:10px 0 0}
+.mas{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:4px;column-gap:var(--g);--g:14px;padding:0 max(5vw,16px) 60px;max-width:1340px;margin:0 auto}
+.ph-i{position:relative;margin:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:var(--bg2);align-self:start}
+.ph-i img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .5s;opacity:0}
+.ph-i img.ld{opacity:1}
+.ph-i:hover img{transform:scale(1.03)}
+.others{display:flex;gap:10px;flex-wrap:wrap;padding:0 max(5vw,16px) 90px;max-width:1340px;margin:0 auto}
+#lb{position:fixed;inset:0;z-index:40;background:rgba(3,2,6,.97);display:none;align-items:center;justify-content:center}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:86vh;object-fit:contain;border-radius:4px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#lb .cap{position:absolute;bottom:18px;left:0;right:0;text-align:center;font-size:13px;color:var(--mute)}
+.lbb{position:absolute;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);cursor:pointer;font-size:22px;display:grid;place-items:center}
+.lbb:hover{background:rgba(255,255,255,.12)}
+#lbp{left:2vw}#lbn{right:2vw}#lbx{top:16px;right:16px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:nth-child(4n+2),.card:nth-child(4n+4){transform:none}.card:nth-child(even){transform:translateY(28px)}.about,.book{grid-template-columns:minmax(0,1fr)}.portrait{max-width:420px;margin:0 auto}}
+@media(max-width:600px){nav .links a:not(.btn){display:none}.cols{grid-template-columns:repeat(3,minmax(0,1fr))}.col:nth-child(n+4){display:none}.row2{grid-template-columns:minmax(0,1fr)}.mas{--g:8px}.lbb{width:44px;height:44px}#lbp,#lbn{bottom:16px;top:auto}.card .meta{left:14px;right:14px;bottom:12px}.hero-c .cta .btn{padding:0 16px}}
+@media(prefers-reduced-motion:reduce){.col,#bokeh i{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bokeh" aria-hidden="true"></div>
+
+<nav id="nav">
+  <a class="logo" href="#" data-t="logo">Daniel Arias</a>
+  <div class="links">
+    <a href="#galerias">Galerías</a>
+    <a href="#sobre-mi">Quién soy</a>
+    <a class="btn glow" href="#agenda">Agenda tu sesión</a>
+  </div>
+</nav>
+
+<main>
+  <header class="hero">
+    <div class="cols" id="cols" aria-hidden="true"></div>
+    <div class="hero-c">
+      <p class="kick" data-t="subtitulo">Portafolio fotográfico</p>
+      <h1><span data-t="nombre">Daniel</span> <em data-t="apellido">Arias</em></h1>
+      <p class="tag" data-t="frase_inicio"></p>
+      <div class="cta">
+        <a class="btn glow" href="#galerias">Ver galerías</a>
+        <a class="btn" href="#sobre-mi">Quién soy</a>
+        <a class="btn" href="#agenda">Agenda tu sesión</a>
+      </div>
+    </div>
+    <div class="scrollhint">Desliza ↓</div>
+  </header>
+
+  <section class="band" id="galerias">
+    <div class="wrap">
+      <div class="head"><h2 data-t="titulo_galerias">Galerías</h2><p data-t="intro_galerias"></p></div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="band" id="sobre-mi">
+    <div class="wrap about">
+      <div class="portrait f-arco" id="portrait"><div class="ph" id="pph"><div><b id="mono">DA</b></div></div></div>
+      <div>
+        <h2 data-t="titulo_quien_soy">Quién soy</h2>
+        <p data-t="bio_1"></p>
+        <p data-t="bio_2"></p>
+        <p class="quote" data-t="cita"></p>
+        <div class="chips" id="chips"></div>
+        <div class="contactline" id="cline"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="agenda">
+    <div class="wrap book">
+      <div><h2 data-t="titulo_agenda">Escríbeme y agenda tu sesión</h2><p class="lead" data-t="intro_agenda"></p></div>
+      <form class="f" id="form" novalidate>
+        <label>Nombre completo<input id="fName" autocomplete="name" required></label>
+        <div class="row2">
+          <label>Número de teléfono<input id="fPhone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Correo electrónico<input id="fEmail" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="row2">
+          <label>Tipo de sesión<select id="fType"></select></label>
+          <label>Fecha tentativa<input id="fDate" type="date"></label>
+        </div>
+        <label>Mensaje<textarea id="fMsg" placeholder="Lugar, número de personas, idea o estilo que te gusta…"></textarea></label>
+        <input type="text" id="fHp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <div class="note" id="fErr" role="alert"></div>
+        <button class="btn glow" type="submit" id="fSend">Enviar solicitud</button>
+        <p class="note">Tus datos solo los ve el fotógrafo para responderte.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© <span id="yr"></span> <span data-t="pie">Daniel Arias · Fotografía</span></span>
+  <a href="#" style="text-decoration:none">Volver arriba ↑</a>
+</footer>
+
+<div id="gv" role="dialog" aria-modal="true" aria-label="Galería">
+  <div class="gv-top"><a class="btn" href="#galerias" id="gvBack">← Galerías</a><span class="logo" data-t="logo">Daniel Arias</span><a class="btn glow" href="#agenda">Agendar</a></div>
+  <div class="gv-head"><h2 id="gvT"></h2><p id="gvS"></p></div>
+  <div class="mas" id="mas"></div>
+  <div class="others" id="others"></div>
+</div>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <img id="lbImg" alt="">
+  <button class="lbb" id="lbp" aria-label="Anterior">‹</button>
+  <button class="lbb" id="lbn" aria-label="Siguiente">›</button>
+  <button class="lbb" id="lbx" aria-label="Cerrar">×</button>
+  <div class="cap" id="lbCap"></div>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/&/g,'y').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'galeria';
+const src=p=>{p=String(p||'');return p.startsWith('/')?p.slice(1):p};
+const th=p=>{const s=src(p);return s.startsWith('img/fotos/')?s.replace('img/fotos/','img/th/'):s};
+const ratios={};
+let S=null,G=[],cur=null,lbList=[],lbI=0;
+
+/* bokeh */
+const cols=['#8b5cf6','#4f7cff','#a855f7','#6366f1','#3b82f6','#c084fc','#22d3ee'];
+let bk='';for(let i=0;i<16;i++){const s=120+((i*97)%260),l=(i*61)%100,t=(i*37+11)%100;bk+=`<i style="width:${s}px;height:${s}px;left:${l}%;top:${t}%;--c:${cols[i%7]};--o:${(.18+(i%5)*.06).toFixed(2)};--b:${18+(i%4)*10}px;--d:${18+(i%6)*4}s;--x:${(i%2?1:-1)*(30+i*3)}px;--y:${(i%3?-1:1)*(40+i*2)}px"></i>`}
+$('#bokeh').innerHTML=bk;
+
+const imgTag=(p,cls,alt)=>`<img src="${esc(th(p))}" data-full="${esc(src(p))}" alt="${esc(alt||'')}" loading="lazy"${cls?` class="${cls}"`:''} onerror="if(this.src.indexOf(this.dataset.full)<0)this.src=this.dataset.full">`;
+
+function render(){
+ const T=S.textos||{};
+ document.querySelectorAll('[data-t]').forEach(el=>{const v=T[el.dataset.t];if(v!=null&&String(v).trim())el.textContent=v});
+ $('#mono').textContent=((T.nombre||'D')[0]+(T.apellido||'A')[0]).toUpperCase();
+ document.title=(T.logo||'Daniel Arias')+' · Fotografía';
+ /* collage */
+ const c=(S.collage_inicio||[]).filter(Boolean),k=Math.max(1,Math.ceil(c.length/5)),colsArr=[];
+ for(let i=0;i<5;i++){let a=c.slice(i*k,i*k+k);if(!a.length)a=c.slice(0,k);colsArr.push(a)}
+ $('#cols').innerHTML=c.length?colsArr.map(a=>`<div class="col">${[...a,...a].map(p=>imgTag(p)).join('')}</div>`).join(''):'';
+ $('#cols').querySelectorAll('img').forEach(i=>i.loading='eager');
+ /* galleries */
+ G=(S.galerias||[]).filter(g=>g&&g.nombre&&!g.oculta).map(g=>({...g,id:slug(g.nombre),fotos:(g.fotos||[]).filter(f=>f&&f.imagen&&!f.oculta)}));
+ const seen={};G.forEach(g=>{seen[g.id]=(seen[g.id]||0)+1;if(seen[g.id]>1)g.id+='-'+seen[g.id]});
+ $('#cards').innerHTML=G.map(g=>{const cov=g.portada||(g.fotos[0]&&g.fotos[0].imagen);return `<a class="card" href="#galeria-${esc(g.id)}" aria-label="Abrir galería ${esc(g.nombre)}">${cov?imgTag(cov):'<div class="empty"></div>'}<div class="meta"><h3>${esc(g.nombre)}</h3><div class="n"><span>${g.fotos.length} fotos</span><span>Ver serie →</span></div></div></a>`}).join('');
+ $('#chips').innerHTML=G.map(g=>`<a href="#galeria-${esc(g.id)}">${esc(g.nombre)}</a>`).join('');
+ const types=G.map(g=>g.nombre);types.push('Otro');$('#fType').innerHTML=types.map(t=>`<option>${esc(t)}</option>`).join('');
+ /* profile */
+ const P=S.perfil||{},forms=['arco','circulo','cuadrada','redondeada'];
+ $('#portrait').className='portrait f-'+(forms.includes(P.forma_marco)?P.forma_marco:'arco');
+ $('#portrait').querySelector('img')?.remove();
+ if(P.foto){const i=new Image();i.alt='Foto de '+(T.logo||'');i.src=src(P.foto);$('#portrait').prepend(i);$('#pph').style.display='none'}
+ /* contact */
+ const C=S.contacto||{},wa=String(C.whatsapp||'').replace(/\D/g,''),ig=String(C.instagram||'').replace(/^@/,'').trim(),p=[];
+ if(wa)p.push(`<span>WhatsApp <a href="https://wa.me/${esc(wa)}" target="_blank" rel="noopener">+${esc(wa)}</a></span>`);
+ if(C.correo)p.push(`<span>Correo <a href="mailto:${esc(C.correo)}">${esc(C.correo)}</a></span>`);
+ if(ig)p.push(`<span>Instagram <a href="https://instagram.com/${esc(ig)}" target="_blank" rel="noopener">@${esc(ig)}</a></span>`);
+ $('#cline').innerHTML=p.join('');
+ route();
+}
+
+/* gallery view */
+const SPAN={pequena:[6,4,3],mediana:[6,6,4],grande:[12,8,6],completa:[12,12,12]};
+const span=s=>{const a=SPAN[s]||SPAN.mediana,w=innerWidth;return w<600?a[0]:w<900?a[1]:a[2]};
+function layout(){if(!cur)return;const m=$('#mas'),cs=getComputedStyle(m),g=parseFloat(cs.getPropertyValue('--g'))||14,W=m.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),col=(W-11*g)/12;
+ m.querySelectorAll('.ph-i').forEach(f=>{const n=span(f.dataset.s),w=col*n+g*(n-1),r=ratios[f.dataset.k]||1.5;let h=Math.min(Math.round(w/r),Math.round(innerHeight*.88));f.style.gridColumn='span '+n;f.style.height=h+'px';f.style.gridRowEnd='span '+Math.ceil((h+g)/4)})}
+new ResizeObserver(()=>layout()).observe($('#mas'));
+function openGal(id){
+ const g=G.find(x=>x.id===id);if(!g)return closeGal();cur=g;
+ $('#gvT').textContent=g.nombre;$('#gvS').textContent=(g.descripcion?g.descripcion+' · ':'')+g.fotos.length+' fotos';
+ $('#mas').innerHTML=g.fotos.length?g.fotos.map((f,i)=>`<figure class="ph-i" data-i="${i}" data-k="${esc(src(f.imagen))}" data-s="${esc(f.tamano||'mediana')}">${imgTag(f.imagen,'',g.nombre+' '+(i+1))}</figure>`).join(''):'<p class="note" style="grid-column:1/-1;grid-row:span 20">Pronto habrá fotos aquí.</p>';
+ $('#mas').querySelectorAll('img').forEach(im=>{const done=()=>{im.classList.add('ld');const k=im.closest('.ph-i').dataset.k;if(im.naturalWidth&&!ratios[k]){ratios[k]=im.naturalWidth/im.naturalHeight;layout()}};if(im.complete&&im.naturalWidth)done();else im.addEventListener('load',done)});
+ $('#others').innerHTML=G.filter(x=>x!==g).map(x=>`<a class="btn" href="#galeria-${esc(x.id)}">${esc(x.nombre)}</a>`).join('');
+ $('#gv').classList.add('on');$('#gv').scrollTop=0;document.body.style.overflow='hidden';layout();
+}
+function closeGal(){cur=null;$('#gv').classList.remove('on');document.body.style.overflow=''}
+$('#mas').onclick=e=>{const f=e.target.closest('.ph-i');if(!f||!cur)return;lbList=cur.fotos.map(x=>src(x.imagen));lbI=+f.dataset.i;$('#lb').classList.add('on');showLb()};
+
+/* lightbox */
+function showLb(){const k=lbList[lbI],im=$('#lbImg');im.src=th(k);const f=new Image();f.onload=()=>{if(lbList[lbI]===k)im.src=f.src};f.src=k;$('#lbCap').textContent=`${cur?cur.nombre:''} · ${lbI+1} / ${lbList.length}`}
+const step=d=>{lbI=(lbI+d+lbList.length)%lbList.length;showLb()};
+const closeLb=()=>$('#lb').classList.remove('on');
+$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);$('#lbx').onclick=closeLb;
+$('#lb').onclick=e=>{if(e.target.id==='lb')closeLb()};
+let tx=0;$('#lb').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+$('#lb').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)step(d<0?1:-1)});
+addEventListener('keydown',e=>{if($('#lb').classList.contains('on')){if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape')closeLb()}else if(e.key==='Escape'&&cur)location.hash='galerias'});
+
+/* routing */
+function route(){if(!S)return;const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith('galeria-'))openGal(h.slice(8));else{closeGal();if(h)setTimeout(()=>document.getElementById(h)?.scrollIntoView(),0)}}
+addEventListener('hashchange',route);
+addEventListener('scroll',()=>$('#nav').classList.toggle('solid',scrollY>40),{passive:true});
+$('#yr').textContent=new Date().getFullYear();
+
+/* booking */
+$('#form').onsubmit=async e=>{
+ e.preventDefault();if($('#fHp').value)return;
+ const v={name:$('#fName').value.trim(),phone:$('#fPhone').value.trim(),email:$('#fEmail').value.trim(),type:$('#fType').value,date:$('#fDate').value,msg:$('#fMsg').value.trim()};
+ const err=!v.name?'Escribe tu nombre.':!/^[+\d\s()-]{7,}$/.test(v.phone)?'Escribe un número de teléfono válido.':!/^\S+@\S+\.\S+$/.test(v.email)?'Escribe un correo válido.':'';
+ $('#fErr').textContent=err;if(err)return;
+ const C=S.contacto||{},wa=String(C.whatsapp||'').replace(/\D/g,'');
+ const txt=`Hola, quiero agendar una sesión.\nNombre: ${v.name}\nTeléfono: ${v.phone}\nCorreo: ${v.email}\nTipo: ${v.type}${v.date?'\nFecha tentativa: '+v.date:''}${v.msg?'\nMensaje: '+v.msg:''}`;
+ const waBtn=wa?`<a class="btn glow" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent(txt)}">Escribir también por WhatsApp</a>`:'';
+ const btn=$('#fSend');btn.disabled=true;btn.textContent='Enviando…';
+ try{
+  if(!C.correo)throw 0;
+  const r=await fetch('https://formsubmit.co/ajax/'+encodeURIComponent(C.correo),{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({Nombre:v.name,Telefono:v.phone,Correo:v.email,'Tipo de sesion':v.type,'Fecha tentativa':v.date||'-',Mensaje:v.msg||'-',_replyto:v.email,_subject:'Nueva solicitud de sesión: '+v.name,_template:'table',_captcha:'false'})});
+  const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==='false')throw 0;
+  $('#form').innerHTML=`<div class="ok"><h3>¡Gracias, ${esc(v.name.split(' ')[0])}!</h3><p class="note">Recibí tu solicitud. Te escribiré pronto al ${esc(v.phone)} o a ${esc(v.email)}.</p>${waBtn}</div>`;
+ }catch(_){
+  btn.disabled=false;btn.textContent='Enviar solicitud';
+  $('#fErr').innerHTML=waBtn||C.correo?`No se pudo enviar desde aquí. Envíame tu solicitud con un toque, ya va con tus datos:<span style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${waBtn.replace('Escribir también por WhatsApp','Enviar por WhatsApp')}${C.correo?`<a class="btn" href="mailto:${esc(C.correo)}?subject=${encodeURIComponent('Sesión fotográfica')}&body=${encodeURIComponent(txt)}">Enviar por correo</a>`:''}</span>`:'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
+ }
+};
+
+/* boot */
+fetch('content/site.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{S=j;render()}).catch(()=>{$('#cards').innerHTML='<p class="note">No se pudo cargar el contenido. Recarga la página.</p>'});
+}
+</script>
+</body>
+</html>
